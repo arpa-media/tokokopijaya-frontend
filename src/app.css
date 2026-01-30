@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Flowbite JS components rely on Tailwind utilities; keep CSS minimal. */
+html, body {
+  height: 100%;
+}
